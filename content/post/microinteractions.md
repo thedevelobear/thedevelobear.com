@@ -108,5 +108,3 @@ export const RegisterButton = () => {
 This way you can easily reward your users for creating an account with a rain of confetti, or you can swap `confetti` for `emoji`, pass `{ emojis: ["🪙"] }` as the third argument and shoot a few coins when the user clicks a donate button. It needs React 18 or later, and it stays quiet for people who prefer reduced motion. Trust me, people will remember those tiny details. Visit [the docs](https://thedevelobear.github.io/react-rewards/) to see every effect live!
 
 ![Animation of react-rewards firing confetti and emoji from a button](/img/Microinteractions/react-rewards.mp4)
-
-Hey, one more thing. I've created the graphics with the help of [www.vecteezy.com](https://vecteezy.com)

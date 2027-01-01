@@ -68,5 +68,3 @@ Because of how web development evolved throughout the years and its growing comp
 It is a blog post with my humble opinion about why people, especially front-end developers, should learn design. It is meant to be a starting point for people to think about whether they should learn design or not. I’ll be glad if you share your opinions with me 🙃
 
 If you're interested in other things Frontend Developers should learn - check out the [Hiring Guide](https://www.toptal.com/developers/front-end#hiring-guide) posted by my friends from Toptal.
-
-Hey, one more thing. I've created the graphics with the help of [www.vecteezy.com](https://vecteezy.com)

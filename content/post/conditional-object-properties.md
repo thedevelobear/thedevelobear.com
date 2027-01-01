@@ -112,5 +112,3 @@ API.post("/profile", {
   ...(newCar !== oldCar && { car: newCar })
 });
 ```
-
-Hey, one more thing. I’ve created the graphics with the help of www.vecteezy.com

@@ -86,5 +86,3 @@ The result should look something like this:
 ![The customised verification email](/img/Styling-cognito-verification-email/email.png)
 
 That’s it. It’s not hard to do that, but it took me a long time to get it working in the first place, so I thought I could share it with you.
-
-Hey, one more thing. I've created the graphics with the help of [www.vecteezy.com](https://vecteezy.com)

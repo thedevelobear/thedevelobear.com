@@ -71,5 +71,3 @@ You can use *logpoints* in order to debug your production apps, but when it come
 That’s it for this quick tutorial. This concept isn’t new, but it is helpful and it lets you save some time and nerves. Remember how to use logpoints in case your next production debugging session looks like this…
 
 ![Meme about debugging in production](/img/Logpoints/kimi.jpg)
-
-Hey, one more thing. I’ve created the graphics with the help of www.vecteezy.com

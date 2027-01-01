@@ -226,5 +226,3 @@ Let me just quote myself here…
 If you read this post, or maybe you just glanced at it but decided to use some of the included tips, then you are not like “most developers”. You’re probably not OK with the performance of your apps and you want to change something — that’s great, I salute you!
 
 Of course there are many other ways to improve performance of your React apps, but hey, we all have to start somewhere, right? I might write part 2 when I find something worth mentioning on this.blog (😎) but until then… have fun speeding up your apps!
-
-Hey, one more thing. I've created the graphics with the help of [www.vecteezy.com](https://vecteezy.com)

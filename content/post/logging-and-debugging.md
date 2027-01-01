@@ -219,5 +219,3 @@ console.yolo = msg => {
 
 console.yolo("Only You Live Once");
 ```
-
-Hey, one more thing. I’ve created the graphics with the help of www.vecteezy.com
