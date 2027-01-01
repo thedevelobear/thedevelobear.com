@@ -1,5 +1,6 @@
 ---
 date: 2020-02-13
+updated: 2027-01-01
 slug: conditional-object-properties
 title: "Conditional object properties in JavaScript"
 description: "Add properties to objects conditionally without if statements!"
@@ -10,9 +11,9 @@ color: "#eda9a4"
 
 ## Intro
 
-I’ve recently come upon a problem where I needed to conditionally add properties to an object. It’s not even that rare — there are plenty of API’s that require sending a field in payload only if it changed on the frontend. Don’t worry though, it’s easy to achieve.
+I’ve recently come upon a problem where I needed to conditionally add properties to an object. It’s not even that rare — there are plenty of APIs that require sending a field in payload only if it changed on the frontend. Don’t worry though, it’s easy to achieve.
 
-Let’s say we have a following object:
+Let’s say we have the following object:
 
 ```js
 const payload = {
@@ -24,7 +25,7 @@ We need to send only the fields that changed. Also, the API doesn’t account fo
 
 ## if else
 
-We could of course write and if statement like that:
+We could of course write an if statement like that:
 
 ```js
 const payload = {};
@@ -37,7 +38,7 @@ We would need to create a separate if statement for each property in the entire 
 
 ## Spread operator
 
-Using ES6 spread operator, we can achieve all of that within the object declaration. It would look like that:
+Using the spread syntax for objects (it came with ES2018, arrays got theirs earlier in ES6), we can achieve all of that within the object declaration. It would look like that:
 
 ```js
 const payload = {
@@ -45,7 +46,7 @@ const payload = {
 };
 ```
 
-Using the …spread operator, we can apply new properties to our object on some condition. In this case I’ve used example Boolean, but we can use anything there — even functions that return truthy or falsy values:
+Using the …spread operator, we can apply new properties to our object on some condition. In this case I’ve used an example Boolean, but we can use anything there — even functions that return truthy or falsy values:
 
 ```js
 const payload = {
@@ -63,21 +64,21 @@ If the condition evaluates to true, the expression will look like that:
 
 `...(true && { name: 'Beart' })`
 
-Knowing how logical AND operator (_&&_) works, we know, that it will be evaluated to:
+Knowing how the logical AND operator (_&&_) works, we know that it will be evaluated to:
 
-`...({ name: 'Beart’ })`
+`...({ name: 'Beart' })`
 
-which is basically and object spread in ES6. The result of that operation is just an object with name property inside.
+which is basically an object spread. The result of that operation is just an object with the name property inside.
 
 However, if the name property hasn’t changed, the conditional statement will evaluate to false, meaning that the line would look like this:
 
-`(false && { name: 'Beart' })`
+`...(false && { name: 'Beart' })`
 
 The AND operator will ignore the object on the right, as the condition is falsy, so we’ll be left with
 
-`…(false)`
+`...(false)`
 
-which is then ignored by the spread operator (keep in mind that it will only work like that in object spread — not in the array spread). In the end we will be left with an empty object.
+which is then ignored by the spread operator (keep in mind that it will [only work like that in object spread](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax) — in an array spread you’ll get a TypeError). In the end we will be left with an empty object.
 
 ## TL;DR
 
