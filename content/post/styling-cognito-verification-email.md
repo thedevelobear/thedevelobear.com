@@ -1,6 +1,6 @@
 ---
 date: 2019-06-28
-updated: 2027-01-01
+updated: 2026-12-08
 slug: styling-cognito-verification-email
 title: How to customize verification emails in Amazon Cognito? Use Lambda!
 description: "Cognito provides a way to verify the users, the developer should be responsible for customising what it looks like. You can edit the messages in the console now, but if you want a different e-mail for each event, you still need a Lambda."

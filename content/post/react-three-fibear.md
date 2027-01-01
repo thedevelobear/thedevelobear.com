@@ -1,6 +1,6 @@
 ---
 date: 2020-10-29
-updated: 2027-01-01
+updated: 2026-12-13
 slug: react-three-fibear
 title: My take on react-three-fiber library
 description: "So I decided to try out the react-three-fiber library, and it was... fun. I did enjoy the result, however the building process was a bit tiring. Let's dive deeper into that."

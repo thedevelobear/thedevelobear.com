@@ -1,6 +1,6 @@
 ---
 date: 2019-03-23
-updated: 2027-01-01
+updated: 2026-12-17
 slug: logpoints
 title: 'Chrome DevTools: using Logpoints for on-demand JavaScript debugging.'
 description: "Google Chrome v73 introduced a cool new feature I’d like to share with you. It’s called logpoints and it’s meant to make it easier to debug the source code of a web app."

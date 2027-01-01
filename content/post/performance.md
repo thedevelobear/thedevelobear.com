@@ -1,6 +1,6 @@
 ---
 date: 2018-09-25
-updated: 2027-01-01
+updated: 2026-12-22
 slug: 5-things-to-improve-performance
 title: 5 things you can do to speed up your React app 🏎
 description: "Fortunately, this won’t be another post that just nags about technology being ahead of us or our inability to fully use its potential, but there is one thing I just have to complain about – we are lazy enough to just be OK with it. We don’t even try to pursue it."

@@ -1,6 +1,6 @@
 ---
 date: 2018-11-18
-updated: 2027-01-01
+updated: 2026-12-29
 slug: microinteractions
 title: Microinteractions, halo effect, react-rewards. Reward your users for little things and make them smile!
 description: "Microinteractions are… let’s say they are events in our apps, that — when used wisely — create a moment of engagement and reward our users for the actions they did."

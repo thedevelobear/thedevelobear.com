@@ -1,6 +1,6 @@
 ---
 date: 2020-02-13
-updated: 2027-01-01
+updated: 2026-12-03
 slug: conditional-object-properties
 title: "Conditional object properties in JavaScript"
 description: "Add properties to objects conditionally without if statements!"

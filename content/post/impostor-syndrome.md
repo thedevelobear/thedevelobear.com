@@ -1,6 +1,6 @@
 ---
 date: 2018-11-04
-updated: 2027-01-01
+updated: 2026-11-28
 slug: the-impostor-syndrome
 title: The impostor syndrome — do you suffer from it?
 description: "Have you ever thought that you shouldn’t do something because others are better than you? Perhaps once in a while you are attacked by the feeling that you are cheating others?"
