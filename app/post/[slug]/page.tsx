@@ -49,6 +49,7 @@ export default async function PostPage({ params }: PageProps<"/post/[slug]">) {
     headline: post.title,
     description: post.description,
     datePublished: post.date,
+    dateModified: post.updated,
     image: `${siteUrl}${post.image}`,
     url: `${siteUrl}${path}`,
     mainEntityOfPage: `${siteUrl}${path}`,
@@ -86,6 +87,14 @@ export default async function PostPage({ params }: PageProps<"/post/[slug]">) {
             </h1>
             <div className="mt-7 flex flex-wrap items-center justify-center gap-x-4 gap-y-3 font-semibold sm:gap-x-7">
               <time dateTime={post.date}>{formatDate(post.date)}</time>
+              {post.updated && (
+                <p>
+                  Updated{" "}
+                  <time dateTime={post.updated}>
+                    {formatDate(post.updated)}
+                  </time>
+                </p>
+              )}
               <p>{post.readingTime} min read</p>
             </div>
           </div>
@@ -105,7 +114,7 @@ export default async function PostPage({ params }: PageProps<"/post/[slug]">) {
         </div>
 
         <div className="mx-auto max-w-[44rem] px-5 pt-12 sm:pt-16">
-          {isOutdated(post.date) && (
+          {isOutdated(post) && (
             <p className="-rotate-1 mb-12 border-3 border-ink border-dashed bg-sheet px-5 py-4 font-semibold">
               This is an older post, so some details may be outdated.
             </p>

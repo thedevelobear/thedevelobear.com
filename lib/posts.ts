@@ -13,6 +13,8 @@ export type Post = {
   description: string;
   /** YYYY-MM-DD */
   date: string;
+  /** YYYY-MM-DD, when the content was last checked and updated. */
+  updated?: string;
   tags: Tag[];
   /** Cover image, as a path under public/. */
   image: string;
@@ -21,6 +23,11 @@ export type Post = {
   /** Minutes. */
   readingTime: number;
 };
+
+/** A front matter date as YYYY-MM-DD. */
+function isoDate(date: string | Date): string {
+  return new Date(date).toISOString().slice(0, 10);
+}
 
 function readPost(fileName: string): Post | null {
   const { data, content } = matter(
@@ -48,7 +55,8 @@ function readPost(fileName: string): Post | null {
     file: fileName.replace(/\.md$/, ""),
     title: data.title,
     description: data.description,
-    date: new Date(data.date).toISOString().slice(0, 10),
+    date: isoDate(data.date),
+    updated: data.updated && isoDate(data.updated),
     tags: data.tags,
     image: data.image,
     color: data.color,
@@ -79,9 +87,12 @@ export function formatDate(date: string): string {
   return dateFormat.format(new Date(date));
 }
 
-/** Whether a YYYY-MM-DD date is more than two years before now. */
-export function isOutdated(date: string, now = new Date()): boolean {
-  const limit = new Date(date);
+/** Whether a post was last updated, or else published, more than two years before now. */
+export function isOutdated(
+  { date, updated }: Pick<Post, "date" | "updated">,
+  now = new Date(),
+): boolean {
+  const limit = new Date(updated ?? date);
   limit.setUTCFullYear(limit.getUTCFullYear() + 2);
   return limit < now;
 }
