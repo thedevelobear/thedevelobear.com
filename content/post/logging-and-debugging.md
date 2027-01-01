@@ -183,7 +183,7 @@ Unfortunately, this is not one of the methods from Chrome's console (it would lo
 
 There are also a few keyboard shortcuts we can use to be more productive:
 
-- **ctrl+K ctrl+L** (L like log) — main shortcut that puts a console.log below. Older versions used **ctrl+alt+L**.
+- **ctrl+K ctrl+L** (L like log) — main shortcut that puts a console.log below.
 - **alt + shift + C** (C like comment) — by pressing this combination you can comment out all console.logs inside a file.
 - **alt + shift + U** (U like uncomment) — uncommenting all console.logs.
 - **alt + shift + D** (D like delete) — deleting all console.logs from the file.

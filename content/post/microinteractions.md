@@ -36,7 +36,7 @@ The trigger is what initiates an interaction. Triggers can be user-initiated or 
 * User-initiated trigger — the user initiates an action.
 * System-initiated trigger — app detects that certain qualifications are met and initiates an action.
 
-A good example of a system-initiated trigger is that blue button that floats over X (or Twitter, as we called it when I wrote this), saying that there are new posts that you didn’t read, when you come back after some time (that’s the qualification that needs to be met). It triggers you to click on it and scrolls you back to the top of your feed.
+A good example of a system-initiated trigger is that blue button that floats over X (formerly Twitter), saying that there are new posts that you didn’t read, when you come back after some time (that’s the qualification that needs to be met). It triggers you to click on it and scrolls you back to the top of your feed.
 
 ### #2 Rules
 Rules are there to determine what should happen after a microinteraction is triggered. They should feel natural for a user, and they are made to help minimize errors. A great example is when you try to send an email through Gmail and you write “I’ve attached…” and you forget to attach a file. Gmail will tell you that “hey, you said that you will attach something and you didn’t! Would you like to send an email anyway?”.
@@ -56,12 +56,12 @@ Swiping is easier and more intuitive for users. It reminds them of physically mo
 Source: [Event cards iOS interaction by Divan Raj | Dribbble](https://dribbble.com/shots/3731362-Event-cards-iOS-interaction)
 
 ### #2 Keeping users informed
-Don’t let your user get bored. Keep them informed and (at least visually) engaged. Take a look at Instagram and their “You're all caught up” banner. People at Instagram know that it is better to tell their users that they’ve already seen the rest of the photos below than to let them get bored by scrolling through the same photos over and over again. (Since 2020 they also put [suggested posts](https://techcrunch.com/2020/08/19/instagram-finds-new-ad-space-at-the-end-of-your-feed-with-launch-of-suggested-posts-feature) right below that banner.)
+Don’t let your user get bored. Keep them informed and (at least visually) engaged. Take a look at Instagram and their “You're all caught up” banner. People at Instagram know that it is better to tell their users that they’ve already seen the rest of the photos below than to let them get bored by scrolling through the same photos over and over again. (They also put [suggested posts](https://techcrunch.com/2020/08/19/instagram-finds-new-ad-space-at-the-end-of-your-feed-with-launch-of-suggested-posts-feature) right below that banner.)
 
 ![Instagram’s “You’re all caught up” banner](/img/Microinteractions/youreallcaughtup.jpg)
 
 ### #3 Rewards
-Reward your users for their actions. Have you ever heard of Facebook Text Delights? They are a great example of rewarding users. They are animations that trigger when you type specific phrases in the comment section. When I wrote this post, “you’re the best” and “wonderful time” did the trick. Facebook has never published an official list though, so don’t be surprised if some phrases don’t work for you.
+Reward your users for their actions. Have you ever heard of Facebook Text Delights? They are a great example of rewarding users. They are animations that trigger when you type specific phrases in the comment section. For example, try typing “congratulations”. Facebook has never published an official list though, so don’t be surprised if some phrases don’t work for you.
 
 ![Animation of a Facebook Text Delight](/img/Microinteractions/fb-great.mp4)
 

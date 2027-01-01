@@ -19,7 +19,7 @@ Fortunately, this won’t be another post that just nags about technology being 
 That’s why I’m going to give you a few tips on how you can speed up your React apps and be proud that you at least tried.
 
 ## 1. Let React Compiler do the boring part
-When I first wrote this post, this tip was about changing `Component` to `PureComponent`. These days you can get the same effect (and more) without touching your components at all. [React Compiler](https://react.dev/learn/react-compiler/introduction) is a build-time tool that memoizes your components, the values inside them and even the JSX they return. Install it:
+This is probably the easiest one to include in your app, because you don't need to touch your components at all. [React Compiler](https://react.dev/learn/react-compiler/introduction) is a build-time tool that memoizes your components, the values inside them and even the JSX they return. Install it:
 
 ```bash
 npm install -D babel-plugin-react-compiler@latest
@@ -43,7 +43,7 @@ There is a catch, of course. The compiler only works well if your components fol
 
 ### What about the other Babel plugins?
 
-I used to recommend two of them here: @babel/plugin-transform-react-constant-elements and @babel/plugin-transform-react-inline-elements. You can forget about both. The compiler already reuses elements that don't change, so you don't need the first one. The second one creates elements in a format that React 19 doesn't accept, so your app will simply crash.
+If you have @babel/plugin-transform-react-constant-elements or @babel/plugin-transform-react-inline-elements in your config, you can forget about both. The compiler already reuses elements that don't change, so you don't need the first one. The second one creates elements in a format that React 19 doesn't accept, so your app will simply crash.
 
 ## 2. toUpdate || !toUpdate – memo?
 No compiler in your project? Then you need to tell React what to skip yourself. By default, when a component re-renders, React re-renders all of its children too, even if their props are exactly the same.
@@ -79,14 +79,14 @@ Be careful with this one. If you forget about a prop that the component actually
 
 ### Still using classes?
 
-[PureComponent](https://react.dev/reference/react/PureComponent) and shouldComponentUpdate() still work, so you don't have to rewrite anything in a panic. React just doesn't recommend class components in new code anymore. The [Recompose](https://github.com/acdlite/recompose) library, which I recommended here before, is no longer maintained. Its author joined the React team and recommends using Hooks instead.
+[PureComponent](https://react.dev/reference/react/PureComponent) and shouldComponentUpdate() still work, so you don't have to rewrite anything in a panic. React just doesn't recommend class components in new code anymore. And if you still use [Recompose](https://github.com/acdlite/recompose), it's no longer maintained and its author recommends using Hooks instead.
 
 ## 3. Find out what really re-renders
 Before you start wrapping everything in memo, check what is actually slow. Not every re-render is bad, and most of them are really cheap.
 
 The best place to start is the Profiler tab in [React Developer Tools](https://react.dev/learn/react-developer-tools). Record it while using your app and you'll see which components rendered and how long it took. If you're using React 19.2 or newer, you'll also find [React Performance tracks](https://react.dev/reference/dev-tools/react-performance-tracks) in the Performance panel in Chrome. In development you can click on a component there and see which props changed.
 
-If you prefer to observe the console, there's [why-did-you-render](https://github.com/welldone-software/why-did-you-render), which notifies you about potentially unnecessary re-renders. It replaced the why-did-you-update library I recommended here before. Two things to remember: use it only in development, and don't use it together with React Compiler, because its author believes they are incompatible.
+If you prefer to observe the console, there's [why-did-you-render](https://github.com/welldone-software/why-did-you-render), which notifies you about potentially unnecessary re-renders. Two things to remember: use it only in development, and don't use it together with React Compiler, because its author believes they are incompatible.
 
 ## 4. Debounce input handlers
 A debounce function can be used to delay certain events so that they don’t get fired up every millisecond. For example, if you create a search input that fetches the suggestions you should debounce the fetching method so that you don’t call the API every time the onChange event handler fires (users can type really fast). It will cause a bearly (😎) noticeable delay between typing and getting the suggestions, but it can significantly improve the overall performance.
