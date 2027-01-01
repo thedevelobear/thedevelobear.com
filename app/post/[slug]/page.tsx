@@ -86,15 +86,12 @@ export default async function PostPage({ params }: PageProps<"/post/[slug]">) {
               {post.title}
             </h1>
             <div className="mt-7 flex flex-wrap items-center justify-center gap-x-4 gap-y-3 font-semibold sm:gap-x-7">
-              <time dateTime={post.date}>{formatDate(post.date)}</time>
-              {post.updated && (
-                <p>
-                  Updated{" "}
-                  <time dateTime={post.updated}>
-                    {formatDate(post.updated)}
-                  </time>
-                </p>
-              )}
+              <p>
+                {post.updated && "Updated "}
+                <time dateTime={post.updated ?? post.date}>
+                  {formatDate(post.updated ?? post.date)}
+                </time>
+              </p>
               <p>{post.readingTime} min read</p>
             </div>
           </div>
