@@ -21,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/about/` },
     ...posts.map((post) => ({
       url: `${siteUrl}/post/${post.slug}/`,
-      lastModified: post.date,
+      lastModified: post.updated ?? post.date,
     })),
   ];
 }

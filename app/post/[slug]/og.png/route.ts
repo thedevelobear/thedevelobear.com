@@ -18,7 +18,7 @@ export async function GET(
   if (!post) notFound();
   return ogImage(
     post.title,
-    `${formatDate(post.date)}, ${post.readingTime} min read`,
+    `${post.updated ? "Updated " : ""}${formatDate(post.updated ?? post.date)}, ${post.readingTime} min read`,
     post.color,
   );
 }

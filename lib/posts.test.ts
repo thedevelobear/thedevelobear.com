@@ -68,6 +68,21 @@ test("every post colour gives ink text AA contrast", () => {
 test("dates are formatted, and posts age out after two years", () => {
   assert.equal(formatDate("2020-10-29"), "29 October 2020");
   const now = new Date("2022-10-29T12:00:00Z");
-  assert.equal(isOutdated("2020-10-29", now), true);
-  assert.equal(isOutdated("2020-10-30", now), false);
+  assert.equal(isOutdated({ date: "2020-10-29" }, now), true);
+  assert.equal(isOutdated({ date: "2020-10-30" }, now), false);
+});
+
+test("an update resets a post's age", () => {
+  const now = new Date("2022-10-29T12:00:00Z");
+  const date = "2018-09-25";
+  assert.equal(isOutdated({ date, updated: "2020-10-30" }, now), false);
+  assert.equal(isOutdated({ date, updated: "2020-10-29" }, now), true);
+});
+
+test("updated dates are valid and not before publication", () => {
+  for (const { slug, date, updated } of posts) {
+    if (updated === undefined) continue;
+    assert.match(updated, /^\d{4}-\d{2}-\d{2}$/, slug);
+    assert.ok(updated >= date, `${slug}: updated before it was published`);
+  }
 });

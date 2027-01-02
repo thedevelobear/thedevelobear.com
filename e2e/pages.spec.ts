@@ -45,9 +45,14 @@ for (const path of [...pages, missingPage]) {
       if (!["data:", "blob:"].includes(url.protocol) && url.origin !== origin) {
         foreign.push(url.href);
       }
-      if (url.pathname.endsWith(".mp4")) videos.push(url.pathname);
     });
     page.on("response", (response) => {
+      // Not on "request": WebKit on Linux reports one for each video without
+      // sending it, which shows up with status 0 and no data.
+      const { pathname } = new URL(response.url());
+      if (pathname.endsWith(".mp4") && response.status() !== 0) {
+        videos.push(pathname);
+      }
       if (response.status() >= 400 && !response.url().endsWith(missingPage)) {
         problems.push(`${response.status()} ${response.url()}`);
       }

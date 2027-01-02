@@ -1,5 +1,6 @@
 ---
 date: 2018-11-04
+updated: 2026-11-28
 slug: the-impostor-syndrome
 title: The impostor syndrome — do you suffer from it?
 description: "Have you ever thought that you shouldn’t do something because others are better than you? Perhaps once in a while you are attacked by the feeling that you are cheating others?"
@@ -13,11 +14,11 @@ color: "#ffc7c2"
 I’ll start with a bold statement that **I’m pretty sure that most of us suffer or at least suffered from the impostor syndrome.** It doesn’t matter if you’ve just begun your journey in software development or you’ve been a well-paid, successful programmer for many years, you can and you will likely face the impostor syndrome. In fact, there are lots of well-known people who have reportedly experienced this phenomenon and the list includes stars like Tom Hanks, Michelle Pfeiffer or Emma Watson. Can you imagine Tom Hanks doubting the greatness of his appearance in *Forrest Gump*? Me neither. ‍🤷‍♂️
 
 ## What is it?
-**Official definition** — Impostor syndrome, also known as fraud syndrome, is a psychological state in which a person starts to doubt their abilities and accomplishments. It is a type of disorder that makes people feel like they are surrounded by individuals better than them and that they got to the point where they are by deceit and cheating. It causes a persistent fear of being exposed as a fraud, either in personal or professional life. This phenomenon was first described in a [study](http://www.paulineroseclance.com/pdf/ip_high_achieving_women.pdf) made in 1978 by Pauline Rose Clance and Suzanne Imes.
+**Common definition** — Impostor syndrome, also known as the impostor phenomenon, is a psychological state in which a person starts to doubt their abilities and accomplishments. Despite the name, it isn’t a recognized medical disorder ([you won’t find it in the DSM](https://www.apa.org/gradpsych/2013/11/fraud)). It makes people feel like they are surrounded by individuals better than them and that they got to the point where they are by deceit and cheating. It causes a persistent fear of being exposed as a fraud, either in personal or professional life. This phenomenon was first described in a [paper](https://paulineroseclance.com/pdf/ip_high_achieving_women.pdf) published in 1978 by Pauline Rose Clance and Suzanne Imes, who studied high-achieving women.
 
 **My definition** — Impostor syndrome is a feeling that makes people hold back in personal and professional life, because they think that people like them couldn’t possibly triumph. We leave the possibility of success to others, because we don’t seem to ourselves to be anything like the people we observe around us or admire.
 
-It turns out, that software development is one of the professions most prone to impostor syndrome.
+It turns out that software developers know it very well. In [one survey of 624 software engineers](https://arxiv.org/abs/2312.03966), more than half had these feelings frequently or intensely.
 
 ## What causes this syndrome?
 
@@ -53,9 +54,7 @@ The internet gives us a more or less unrestricted access to information from all
 
 While the quote itself seems quite humorous, it accurately illustrates what I want you to learn from this blog post. (I’m also pretty sure that de Montaigne wrote this in French and didn’t use an emoji 😛)
 
-Now that you know what the impostor syndrome is all about, I want you to know that it is not that bad at all. It may even become helpful but you must realize that all the people you admire basically encounter similar difficulties as ourselves. We know ourselves from the inside, but we only know others from the outside. The more front-end way to say that is that we know the front-end, the back-end, basically every line of code we consist of, but we only the “UI design” of other people (unless it's dark, then we only know the wireframes). As soon as we realize that; we may be able to overcome the feeling and start doing things that we wouldn’t do before. This blog proves that.
+Now that you know what the impostor syndrome is all about, I want you to know that it is not that bad at all. It may even become helpful but you must realize that all the people you admire basically encounter similar difficulties as ourselves. We know ourselves from the inside, but we only know others from the outside. The more front-end way to say that is that we know the front-end, the back-end, basically every line of code we consist of, but we only know the “UI design” of other people (unless it's dark, then we only know the wireframes). As soon as we realize that, we may be able to overcome the feeling and start doing things that we wouldn’t do before. This blog proves that.
 
 ### Why is it good for us?
 The impostor syndrome indicates that we are getting out of our comfort zones. And that means that we are developing ourselves, we are growing. Remember, **as soon as you start to feel like the smartest and the most talented person in the room, it means that you are in the wrong room.** So always aim to feel and chase the impostor syndrome. It will make you do things that you wouldn’t have done before. It will also help you become a person you previously only admired.
-
-Hey, one more thing. I've created the graphics with the help of [www.vecteezy.com](https://vecteezy.com)

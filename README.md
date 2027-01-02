@@ -45,8 +45,9 @@ CI (`.github/workflows/ci.yml`) runs all of this. The `[TODO:` check is a separa
 
 ## Writing a post
 
-Add a Markdown file to `content/post/`. Front matter: `slug`, `title`, `description`, `date`, `tags` (`code`, `design`), `image` and `color` are required; `draft` is optional.
+Add a Markdown file to `content/post/`. Front matter: `slug`, `title`, `description`, `date`, `tags` (`code`, `design`), `image` and `color` are required; `draft` and `updated` are optional.
 
+- `updated` is the date you last checked and updated the content (not for typo-only fixes). The post page shows it instead of `date`, and the "older post" notice counts from it.
 - `image` is the cover art, shown as a print on the post's tile and page.
 - `color` is the post's flat background colour, as `"#rrggbb"` (keep the quotes: `#` starts a YAML comment). Black text sits on it, so keep it light; `pnpm test:unit` fails below WCAG AA contrast.
 
